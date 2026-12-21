@@ -1,0 +1,24 @@
+<!doctype html><html lang="zh"><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'self';script-src 'self' 'unsafe-eval';style-src 'self' 'unsafe-inline';img-src 'self' data: blob:;object-src 'none';frame-src 'none';base-uri 'none'">
+<link rel="stylesheet" href="dist/index.css"><link rel="stylesheet" href="style.css">
+<body><aside><div class="brand"><span><i data-lucide="book-open"></i>✦</span>桃笺 </div>
+<div class="row"><button id="new"><i data-lucide="plus"></i>新建文档</button><button id="open" title="打开 Ctrl+O"><i data-lucide="folder-open"></i></button></div>
+<button id="folder">＋ 打开文件夹</button><section id="tree"></section><label>最近打开</label><section id="recent"></section><label>文档大纲</label><section id="outline"></section>
+</aside>
+<main><nav></nav><header><button id="side" title="侧栏"><i data-lucide="panel-left"></i></button><b id="title">欢迎使用桃笺</b><small id="state"></small><div class="grow"></div><button id="ai" title="桃笺助手"><i data-lucide="sparkles"></i></button><button id="find" title="查找替换 Ctrl+F"><i data-lucide="search"></i></button><button id="source" title="源码 Ctrl+/"><i data-lucide="code-xml"></i>源码</button><button id="focus" title="专注 F8"><i data-lucide="maximize"></i></button><button id="export" title="导出"><i data-lucide="download"></i></button><button id="print" title="打印或导出 PDF"><i data-lucide="printer"></i></button><button id="as" title="另存为"><i data-lucide="save-all"></i></button><button id="save"><i data-lucide="save"></i>保存</button></header>
+<div id="formats" hidden><button>Word</button><button>PDF</button><button>HTML</button></div><div hidden id="search"><input id="query" placeholder="查找"><input id="replacement" placeholder="替换为"><button id="next">下一个</button><button id="replace">替换</button><button id="all">全部替换</button><button id="end">×</button></div><div id="editor"></div><textarea hidden spellcheck="false"></textarea><footer><span id="mode">即时渲染</span><div class="grow"></div><span id="count"></span> <button id="auto" title="已命名文件自动写回，未命名文件保留草稿">自动保存</button><button id="minus">−</button><span id="zoom">100%</span><button id="plus">+</button></footer></main>
+<div id="assistant" hidden>
+<div class="row"><b>桃笺助手</b><div class="grow"></div><button id="hideAI">×</button></div>
+<details open><summary>模型设置 · 兼容 OpenAI 接口</summary>
+<input id="url" placeholder="完整地址 https://…/v1/chat/completions">
+<input id="model" placeholder="模型名称">
+<input type="password" id="key" autocomplete="off" placeholder="API Key · 仅本次运行"></details>
+<div class="row"><input id="term" placeholder="关键词，空格分隔"><button id="lookup">本地检索</button></div>
+<div class="row"><button id="selection">使用选区</button><button id="whole">使用全文</button><button id="empty">清空</button></div>
+<textarea id="context" placeholder="待发送材料 · 可编辑，检索结果仅在本地显示"></textarea>
+<select id="action"><option>根据材料回答问题，标明引用文件</option><option>润色中文，保持原意</option><option>总结核心观点</option><option>中英文互译</option><option>解释代码</option><option>生成面试问题及参考答案</option><option>按原文风格续写</option></select>
+<textarea id="question" placeholder="补充问题或写作要求"></textarea>
+<button id="ask">发送给模型</button><div id="reply"></div><button id="copyReply">复制结果</button>
+</div>
+<script src="dist/js/icons/ant.js"></script><link rel="preload" as="script" href="dist/js/lute/lute.min.js"><script src="icons.js"></script><script src="dist/index.min.js"></script><script src="app.js"></script></body></html>
+
+

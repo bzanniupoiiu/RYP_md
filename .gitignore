@@ -1,0 +1,8 @@
+/node_modules/
+/ui/dist/
+/ui/icons.js
+/out/
+/deps/
+*.zip
+*.log
+.env*
